@@ -1,4 +1,4 @@
-// Cute Pets Site — Zero-tracking language switcher (FR / EN) & screenshot lightbox
+// Cute Pets Site - Zero-tracking language switcher (FR / EN) & screenshot lightbox
 (function () {
   const params = new URLSearchParams(window.location.search);
   const queryLang = params.get("lang");

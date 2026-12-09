@@ -1,4 +1,4 @@
-# Cute Pets — Site officiel & pages App Store Connect
+# Cute Pets - Site officiel & pages App Store Connect
 
 Site statique (FR / EN, mode clair & sombre, zéro cookie, zéro suivi) hébergé via GitHub Pages pour l'application macOS **Cute Pets** (`com.cutepets.app`).
 
