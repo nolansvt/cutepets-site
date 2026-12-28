@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Une visite pour toi / A visit for you - Cute Pets</title>
+  <meta name="description" content="Un compagnon Cute Pets veut venir jouer dans ton jardin. A Cute Pets companion wants to come and play in your garden.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="Une visite pour toi · Cute Pets">
+  <meta property="og:description" content="Un compagnon en pixel art veut venir jouer dans ton jardin.">
+  <meta property="og:image" content="https://nolansvt.github.io/cutepets-site/assets/app-icon.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./">
+        <img src="assets/app-icon.png" alt="Cute Pets">
+        <span>Cute Pets</span>
+      </a>
+      <nav class="nav">
+        <a class="hide-mobile" href="./"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a>
+        <a class="hide-mobile" href="support.html"><span class="lang-fr">Support</span><span class="lang-en">Support</span></a>
+        <a class="hide-mobile" href="privacy.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="fr" class="active">FR</button>
+          <button type="button" data-set-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-narrow">
+    <section id="visit" class="visit" hidden>
+      <img id="visit-sprite" class="visit-sprite pixel" src="assets/app-icon.png" alt="">
+      <h1>
+        <span class="lang-fr"><bdi data-visit="pet"></bdi> veut te rendre visite</span>
+        <span class="lang-en"><bdi data-visit="pet"></bdi> wants to visit you</span>
+      </h1>
+      <p class="visit-from" id="visit-from">
+        <span class="lang-fr">De la part de <bdi data-visit="friend"></bdi></span>
+        <span class="lang-en">From <bdi data-visit="friend"></bdi></span>
+      </p>
+      <blockquote id="visit-greeting" class="visit-greeting" dir="auto" data-visit="greeting"></blockquote>
+
+      <div class="visit-actions">
+        <a id="visit-open" class="btn btn-primary" href="#">
+          <span class="lang-fr">Ouvrir dans Cute Pets</span>
+          <span class="lang-en">Open in Cute Pets</span>
+        </a>
+        <a class="btn btn-secondary" href="https://apps.apple.com/app/id6845820326">
+          <span class="lang-fr">Télécharger l'app</span>
+          <span class="lang-en">Get the app</span>
+        </a>
+      </div>
+
+      <p class="visit-help">
+        <span class="lang-fr">Tu viens d'installer l'app ? Reviens sur cette page et touche « Ouvrir dans Cute Pets ». Tu peux aussi copier le code et le coller dans l'app, dans « Accueillir un ami ».</span>
+        <span class="lang-en">Just installed the app? Come back to this page and tap “Open in Cute Pets”. You can also copy the code and paste it in the app’s friend visits screen.</span>
+      </p>
+      <button type="button" id="visit-copy" class="btn btn-secondary visit-copy">
+        <span id="visit-copy-idle"><span class="lang-fr">Copier le code</span><span class="lang-en">Copy the code</span></span>
+        <span id="visit-copy-done" hidden><span class="lang-fr">Code copié</span><span class="lang-en">Code copied</span></span>
+      </button>
+      <p id="visit-code" class="visit-code" hidden></p>
+    </section>
+
+    <section id="visit-missing" class="visit">
+      <img class="visit-sprite pixel" src="assets/sprites/ghost.png" alt="">
+      <h1>
+        <span class="lang-fr">Aucune visite dans ce lien</span>
+        <span class="lang-en">No visit in this link</span>
+      </h1>
+      <p class="visit-help">
+        <span class="lang-fr">Le lien est incomplet. Demande à ton ami de le renvoyer en entier, ou de t'envoyer son code qui commence par CUTE-.</span>
+        <span class="lang-en">The link is incomplete. Ask your friend to send the whole link again, or the code that starts with CUTE-.</span>
+      </p>
+      <div class="visit-actions">
+        <a class="btn btn-secondary" href="./">
+          <span class="lang-fr">Découvrir Cute Pets</span>
+          <span class="lang-en">Discover Cute Pets</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© 2026 Cute Pets</div>
+      <div class="footer-links">
+        <a href="./"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a>
+        <a href="privacy.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a>
+        <a href="terms.html"><span class="lang-fr">Conditions d'utilisation</span><span class="lang-en">Terms of Use</span></a>
+        <a href="support.html"><span class="lang-fr">Support</span><span class="lang-en">Support</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+  <script src="assets/visit.js"></script>
+</body>
+</html>
